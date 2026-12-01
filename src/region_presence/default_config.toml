@@ -3,7 +3,7 @@
 [simulation]
 duration_s = 300
 dt = 0.1          # sensor sample period
-seed = 7          # remove for a different run every time
+seed = 7          # fixed seed: every run is identical; change it (or use --seed) for a different run
 initial_state = "outside"   # outside | in_a | in_b: where the sensor starts (known a priori)
 
 [sensor]
